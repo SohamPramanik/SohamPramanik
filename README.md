@@ -44,9 +44,12 @@ Writers can publish a standalone **Moment** or connect several Moments into a **
 | Deployment and tools | Docker, Nginx, Linux, Git, GitHub, Postman, Render, Vercel |
 | Computer science | Data structures and algorithms, OOP, database systems, operating systems, computer networks |
 
+<!--
+
 ## 🔎 What I'm learning
 
 I'm exploring how **Redis** caching affects API response times, how **BullMQ** workers handle retries, and how **Nginx** routes requests across backend services.
+-->
 
 ## 🧠 Problem solving
 
